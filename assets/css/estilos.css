@@ -1,0 +1,73 @@
+body{
+    text-align: center;
+    margin-top: 5%;
+    font-family: consolas;
+    font-size: 20px; 
+    padding: 50px;
+    
+}
+.fondo {
+    background-image: url('../img/fondo.jpg');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.9;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+.contenido {
+  position: relative;
+  padding: 50px;
+  z-index: 1;
+}
+.logo {
+    width: 190px;
+    height: 210px;
+    margin-top: 20px;
+    border: 2px solid #00ff00;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #00ff00;
+}
+.michroma-regular {
+  font-family: "Michroma";
+  display: block;
+  font-weight: bold;
+  font-style: normal; 
+  margin-top: 15px;
+  text-shadow: 0 0 3px #00ff00;
+}
+.michroma {
+  font-family: "Michroma";
+  display: block;
+  font-weight: bold;
+  /*font-style: normal; */ 
+  /*margin-top: 5px; */
+  text-shadow: 0 0 3px #00ff00;
+}
+button {
+    background-color: black;
+    border: none;
+    color: darkgreen;
+    padding: 10px 20px;
+    margin: 10px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 10px #00ff00
+   
+}
+#boton:hover {
+ background-color: yellowgreen;
+ color: red;
+ font-size: 20px;
+ border-radius: 10px;
+             }  
+             
+#nombre_cat:hover{
+
+    
+}
